@@ -902,3 +902,77 @@ h1 img {
     }
 
 }
+
+
+/* ========================================
+   PÁGINA DE CONSULTAS ACADÉMICAS
+   ======================================== */
+
+.descripcion-consultas {
+    max-width: 850px;
+    margin: 20px auto 30px;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.descripcion-consultas p {
+    margin-bottom: 15px;
+}
+
+/* Contenedor del formulario */
+
+.formulario-consultas {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 30px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+/* Formulario de Google */
+
+.formulario-consultas iframe {
+    display: block;
+    width: 100%;
+    height: 1341px;
+    border: none;
+    margin: 0 auto;
+}
+
+/* Enlace alternativo */
+
+.enlace-formulario {
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 15px auto;
+    padding: 10px;
+}
+
+.enlace-formulario a {
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+/* Adaptación a dispositivos móviles */
+
+@media (max-width: 600px) {
+
+    .descripcion-consultas {
+        padding: 0 15px;
+    }
+
+    .formulario-consultas {
+        padding: 0;
+    }
+
+    .formulario-consultas iframe {
+        height: 1500px;
+    }
+
+    .enlace-formulario {
+        padding: 10px 15px;
+    }
+}
+
